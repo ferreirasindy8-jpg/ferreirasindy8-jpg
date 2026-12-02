@@ -1,11 +1,12 @@
 # 🩸 SINDY FERREIRA
+
 ### Desenvolvedora Web | Desenvolvimento de Sistemas
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge&logo=javascript&logoColor=white" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge\&logo=css3\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge\&logo=javascript\&logoColor=white)" />
+\</p>
 
 ---
 
@@ -28,24 +29,28 @@ Gosto de desenvolver projetos próprios, explorar novas ideias e transformar con
 ## 🔴 MEUS PROJETOS
 
 ### 01. HRS Fitness
+
 Projeto voltado ao universo fitness.
 
-🔗 https://hrsfitness.netlify.app/
+🔗 [https://hrsfitness.netlify.app/](https://hrsfitness.netlify.app/)
 
 ### 02. Story Gamer
+
 Projeto relacionado ao universo dos jogos.
 
-🔗 https://storygamer.netlify.app/
+🔗 [https://storygamer.netlify.app/](https://storygamer.netlify.app/)
 
 ### 03. NexaTech
+
 Projeto de tecnologia.
 
-🔗 https://nexatech12.netlify.app/
+🔗 [https://nexatech12.netlify.app/](https://nexatech12.netlify.app/)
 
 ### 04. Lovely Speculoos
+
 Projeto com identidade visual própria.
 
-🔗 https://lovely-speculoos-8f1458.netlify.app/
+🔗 [https://lovely-speculoos-8f1458.netlify.app/](https://lovely-speculoos-8f1458.netlify.app/)
 
 ## 🩸 OBJETIVOS
 
@@ -56,14 +61,8 @@ Projeto com identidade visual própria.
 
 ---
 
-<p align="center">
-  <strong>“Cada linha de código é uma nova possibilidade.”</strong>
-</p>
+\<p align="center">   \<strong>“Cada linha de código é uma nova possibilidade.”\</strong> \</p>
 
-<p align="center">
-  🖤 Obrigada por visitar meu perfil. ❤️
-</p>
+\<p align="center">   🖤 Obrigada por visitar meu perfil. ❤️ \</p>
 
-<p align="center">
-  <a href="https://github.com/ferreirasindy8-jpg">GITHUB</a>
-</p>
+\<p align="center">   \<a href="[https://github.com/ferreirasindy8-jpg](https://github.com/ferreirasindy8-jpg)">GITHUB\</a> \</p>
