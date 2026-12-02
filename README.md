@@ -1,16 +1,53 @@
-## Hi there 👋
+# Olá! Eu sou a Sindy Ferreira 👋
 
-<!--
-**ferreirasindy8-jpg/ferreirasindy8-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora em formação | Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+Sou uma desenvolvedora em formação, interessada em tecnologia, criação de sites, desenvolvimento de aplicativos e jogos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de transformar ideias em projetos digitais e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+
+## 🚀 Tecnologias e conhecimentos
+
+- HTML5
+- CSS3
+- JavaScript
+- Lógica de programação
+- Desenvolvimento de sistemas
+- Criação de sites e aplicações web
+
+## 🌐 Meus projetos
+
+**1. HRS Fitness**
+
+https://hrsfitness.netlify.app/
+
+**2. Story Gamer**
+
+https://storygamer.netlify.app/
+
+**3. NexaTech**
+
+https://nexatech12.netlify.app/
+
+**4. Lovely Speculoos**
+
+https://lovely-speculoos-8f1458.netlify.app/
+
+## 💡 Sobre mim
+
+- 🎓 Formação em Desenvolvimento de Sistemas.
+- 💻 Interesse em desenvolvimento web.
+- 🎮 Interesse em criação de jogos e aplicativos.
+- 📚 Sempre buscando aprender e evoluir.
+- 🚀 Desenvolvo projetos com apoio de ferramentas de inteligência artificial, compreendendo e modificando boa parte do código.
+
+## 📫 Contato
+
+- GitHub: https://github.com/ferreirasindy8-jpg
+- E-mail: ferreirasindy8@gmail.com
+
+---
+
+*"Transformando ideias em projetos e aprendendo a cada linha de código."*
+
+
