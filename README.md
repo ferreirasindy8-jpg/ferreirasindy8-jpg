@@ -1,53 +1,82 @@
-# Olá! Eu sou a Sindy Ferreira 👋
+# 🩸 Sindy Ferreira | Desenvolvedora Web
 
-### Desenvolvedora em formação | Desenvolvimento de Sistemas
-
-Sou uma desenvolvedora em formação, interessada em tecnologia, criação de sites, desenvolvimento de aplicativos e jogos.
-
-Gosto de transformar ideias em projetos digitais e estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
-
-## 🚀 Tecnologias e conhecimentos
-
-- HTML5
-- CSS3
-- JavaScript
-- Lógica de programação
-- Desenvolvimento de sistemas
-- Criação de sites e aplicações web
-
-## 🌐 Meus projetos
-
-**1. HRS Fitness**
-
-https://hrsfitness.netlify.app/
-
-**2. Story Gamer**
-
-https://storygamer.netlify.app/
-
-**3. NexaTech**
-
-https://nexatech12.netlify.app/
-
-**4. Lovely Speculoos**
-
-https://lovely-speculoos-8f1458.netlify.app/
-
-## 💡 Sobre mim
-
-- 🎓 Formação em Desenvolvimento de Sistemas.
-- 💻 Interesse em desenvolvimento web.
-- 🎮 Interesse em criação de jogos e aplicativos.
-- 📚 Sempre buscando aprender e evoluir.
-- 🚀 Desenvolvo projetos com apoio de ferramentas de inteligência artificial, compreendendo e modificando boa parte do código.
-
-## 📫 Contato
-
-- GitHub: https://github.com/ferreirasindy8-jpg
-- E-mail: ferreirasindy8@gmail.com
+\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPMENT-WEB-red?style=for-the-badge](https://img.shields.io/badge/DEVELOPMENT-WEB-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML5-black?style=for-the-badge\&logo=html5)" />   \<img src="[https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3](https://img.shields.io/badge/CSS3-black?style=for-the-badge\&logo=css3)" />   \<img src="[https://img.shields.io/badge/JAVASCRIPT-black?style=for-the-badge&logo=javascript](https://img.shields.io/badge/JAVASCRIPT-black?style=for-the-badge\&logo=javascript)" /> \</p>
 
 ---
 
-*"Transformando ideias em projetos e aprendendo a cada linha de código."*
+### 🖤 Sobre mim
 
+Olá! Eu sou a **Sindy Ferreira**.
 
+Sou desenvolvedora em formação na área de Desenvolvimento de Sistemas, apaixonada por tecnologia e criação de projetos digitais.
+
+Tenho interesse em desenvolver:
+
+- 🌐 Sites e aplicações web.
+- 🎮 Jogos digitais.
+- 📱 Aplicativos.
+- 💻 Projetos interativos.
+
+Gosto de transformar ideias em projetos reais, aprender novas tecnologias e melhorar minhas habilidades constantemente.
+
+---
+
+### ⚙️ Tecnologias e conhecimentos
+
+| Tecnologia                  | Conhecimento                     |
+| --------------------------- | -------------------------------- |
+| HTML5                       | Estrutura de páginas             |
+| CSS3                        | Estilização e layouts            |
+| JavaScript                  | Interatividade e funcionalidades |
+| Lógica de programação       | Fundamentos de desenvolvimento   |
+| Desenvolvimento de sistemas | Criação de soluções digitais     |
+
+---
+
+### 🔥 Meus projetos
+
+**01 — HRS Fitness**
+
+Site voltado ao universo fitness.
+
+🔗 [https://hrsfitness.netlify.app/](https://hrsfitness.netlify.app/)
+
+**02 — Story Gamer**
+
+Projeto relacionado ao universo dos jogos.
+
+🔗 [https://storygamer.netlify.app/](https://storygamer.netlify.app/)
+
+**03 — NexaTech**
+
+Projeto de tecnologia.
+
+🔗 [https://nexatech12.netlify.app/](https://nexatech12.netlify.app/)
+
+**04 — Lovely Speculoos**
+
+Projeto com identidade visual própria.
+
+🔗 [https://lovely-speculoos-8f1458.netlify.app/](https://lovely-speculoos-8f1458.netlify.app/)
+
+---
+
+### 🩸 Meu objetivo
+
+Continuar evoluindo como desenvolvedora, criar projetos cada vez melhores e adquirir experiência na área de tecnologia.
+
+Acredito que cada projeto é uma oportunidade de aprender algo novo.
+
+---
+
+\<p align="center">
+&#x20; \<strong>🖤 Transformando ideias em projetos. 🩸\</strong>
+\</p>
+
+\<p align="center">
+&#x20; Obrigada por visitar meu perfil!
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/ferreirasindy8-jpg](https://github.com/ferreirasindy8-jpg)">Meu GitHub\</a>
+\</p>
