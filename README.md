@@ -1,82 +1,69 @@
-# 🩸 Sindy Ferreira | Desenvolvedora Web
+# 🩸 SINDY FERREIRA
+### Desenvolvedora Web | Desenvolvimento de Sistemas
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPMENT-WEB-red?style=for-the-badge](https://img.shields.io/badge/DEVELOPMENT-WEB-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML5-black?style=for-the-badge\&logo=html5)" />   \<img src="[https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3](https://img.shields.io/badge/CSS3-black?style=for-the-badge\&logo=css3)" />   \<img src="[https://img.shields.io/badge/JAVASCRIPT-black?style=for-the-badge&logo=javascript](https://img.shields.io/badge/JAVASCRIPT-black?style=for-the-badge\&logo=javascript)" /> \</p>
-
----
-
-### 🖤 Sobre mim
-
-Olá! Eu sou a **Sindy Ferreira**.
-
-Sou desenvolvedora em formação na área de Desenvolvimento de Sistemas, apaixonada por tecnologia e criação de projetos digitais.
-
-Tenho interesse em desenvolver:
-
-- 🌐 Sites e aplicações web.
-- 🎮 Jogos digitais.
-- 📱 Aplicativos.
-- 💻 Projetos interativos.
-
-Gosto de transformar ideias em projetos reais, aprender novas tecnologias e melhorar minhas habilidades constantemente.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge&logo=javascript&logoColor=white" />
+</p>
 
 ---
 
-### ⚙️ Tecnologias e conhecimentos
+## 🖤 SOBRE MIM
 
-| Tecnologia                  | Conhecimento                     |
-| --------------------------- | -------------------------------- |
-| HTML5                       | Estrutura de páginas             |
-| CSS3                        | Estilização e layouts            |
-| JavaScript                  | Interatividade e funcionalidades |
-| Lógica de programação       | Fundamentos de desenvolvimento   |
-| Desenvolvimento de sistemas | Criação de soluções digitais     |
+Olá! Sou Sindy Ferreira, desenvolvedora em formação na área de Desenvolvimento de Sistemas.
 
----
+Tenho interesse em tecnologia, programação e criação de experiências digitais.
 
-### 🔥 Meus projetos
+Gosto de desenvolver projetos próprios, explorar novas ideias e transformar conceitos em aplicações funcionais.
 
-**01 — HRS Fitness**
+## ⚙️ TECNOLOGIAS
 
-Site voltado ao universo fitness.
+- HTML5
+- CSS3
+- JavaScript
+- Lógica de programação
+- Desenvolvimento de sistemas
 
-🔗 [https://hrsfitness.netlify.app/](https://hrsfitness.netlify.app/)
+## 🔴 MEUS PROJETOS
 
-**02 — Story Gamer**
+### 01. HRS Fitness
+Projeto voltado ao universo fitness.
 
+🔗 https://hrsfitness.netlify.app/
+
+### 02. Story Gamer
 Projeto relacionado ao universo dos jogos.
 
-🔗 [https://storygamer.netlify.app/](https://storygamer.netlify.app/)
+🔗 https://storygamer.netlify.app/
 
-**03 — NexaTech**
-
+### 03. NexaTech
 Projeto de tecnologia.
 
-🔗 [https://nexatech12.netlify.app/](https://nexatech12.netlify.app/)
+🔗 https://nexatech12.netlify.app/
 
-**04 — Lovely Speculoos**
-
+### 04. Lovely Speculoos
 Projeto com identidade visual própria.
 
-🔗 [https://lovely-speculoos-8f1458.netlify.app/](https://lovely-speculoos-8f1458.netlify.app/)
+🔗 https://lovely-speculoos-8f1458.netlify.app/
+
+## 🩸 OBJETIVOS
+
+- Evoluir minhas habilidades de programação.
+- Desenvolver sites, jogos e aplicativos.
+- Aprender novas tecnologias.
+- Construir projetos cada vez mais completos.
 
 ---
 
-### 🩸 Meu objetivo
+<p align="center">
+  <strong>“Cada linha de código é uma nova possibilidade.”</strong>
+</p>
 
-Continuar evoluindo como desenvolvedora, criar projetos cada vez melhores e adquirir experiência na área de tecnologia.
+<p align="center">
+  🖤 Obrigada por visitar meu perfil. ❤️
+</p>
 
-Acredito que cada projeto é uma oportunidade de aprender algo novo.
-
----
-
-\<p align="center">
-&#x20; \<strong>🖤 Transformando ideias em projetos. 🩸\</strong>
-\</p>
-
-\<p align="center">
-&#x20; Obrigada por visitar meu perfil!
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/ferreirasindy8-jpg](https://github.com/ferreirasindy8-jpg)">Meu GitHub\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/ferreirasindy8-jpg">GITHUB</a>
+</p>
