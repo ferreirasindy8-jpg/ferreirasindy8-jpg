@@ -1,68 +1,61 @@
 # 🩸 SINDY FERREIRA
 
-### Desenvolvedora Web | Desenvolvimento de Sistemas
+### Desenvolvedora Web | Tecnologia | Jogos | Aplicativos
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge\&logo=javascript\&logoColor=white)" />
-\</p>
+*Transformando ideias em projetos.*
 
 ---
-
-## 🖤 SOBRE MIM
-
-Olá! Sou Sindy Ferreira, desenvolvedora em formação na área de Desenvolvimento de Sistemas.
-
-Tenho interesse em tecnologia, programação e criação de experiências digitais.
-
-Gosto de desenvolver projetos próprios, explorar novas ideias e transformar conceitos em aplicações funcionais.
 
 ## ⚙️ TECNOLOGIAS
 
-- HTML5
-- CSS3
-- JavaScript
-- Lógica de programação
-- Desenvolvimento de sistemas
-
-## 🔴 MEUS PROJETOS
-
-### 01. HRS Fitness
-
-Projeto voltado ao universo fitness.
-
-🔗 [https://hrsfitness.netlify.app/](https://hrsfitness.netlify.app/)
-
-### 02. Story Gamer
-
-Projeto relacionado ao universo dos jogos.
-
-🔗 [https://storygamer.netlify.app/](https://storygamer.netlify.app/)
-
-### 03. NexaTech
-
-Projeto de tecnologia.
-
-🔗 [https://nexatech12.netlify.app/](https://nexatech12.netlify.app/)
-
-### 04. Lovely Speculoos
-
-Projeto com identidade visual própria.
-
-🔗 [https://lovely-speculoos-8f1458.netlify.app/](https://lovely-speculoos-8f1458.netlify.app/)
-
-## 🩸 OBJETIVOS
-
-- Evoluir minhas habilidades de programação.
-- Desenvolver sites, jogos e aplicativos.
-- Aprender novas tecnologias.
-- Construir projetos cada vez mais completos.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-DC143C?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-DC143C?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-DC143C?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-DC143C?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
-\<p align="center">   \<strong>“Cada linha de código é uma nova possibilidade.”\</strong> \</p>
+## 🔴 MEUS PROJETOS
 
-\<p align="center">   🖤 Obrigada por visitar meu perfil. ❤️ \</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🩸 HRS Fitness</h3>
+      <a href="https://hrsfitness.netlify.app/">
+        <img src="https://img.shields.io/badge/ACESSAR_PROJETO-HRS_FITNESS-DC143C?style=for-the-badge" />
+      </a>
+      <p>Projeto voltado ao universo fitness.</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🎮 Story Gamer</h3>
+      <a href="https://storygamer.netlify.app/">
+        <img src="https://img.shields.io/badge/ACESSAR_PROJETO-STORY_GAMER-DC143C?style=for-the-badge" />
+      </a>
+      <p>Projeto relacionado ao universo dos jogos.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>💻 NexaTech</h3>
+      <a href="https://nexatech12.netlify.app/">
+        <img src="https://img.shields.io/badge/ACESSAR_PROJETO-NEXATECH-DC143C?style=for-the-badge" />
+      </a>
+      <p>Projeto de tecnologia.</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🌹 Lovely Speculoos</h3>
+      <a href="https://lovely-speculoos-8f1458.netlify.app/">
+        <img src="https://img.shields.io/badge/ACESSAR_PROJETO-LOVELY_SPECULOOS-DC143C?style=for-the-badge" />
+      </a>
+      <p>Projeto com identidade visual própria.</p>
+    </td>
+  </tr>
+</table>
 
-\<p align="center">   \<a href="[https://github.com/ferreirasindy8-jpg](https://github.com/ferreirasindy8-jpg)">GITHUB\</a> \</p>
+---
+
+<p align="center">
+  <strong>🖤 Sindy Ferreira | Development • Web 🩸</strong>
+</p>
